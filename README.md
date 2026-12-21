@@ -98,6 +98,11 @@ critical manuscript review, and feedback.
 - Multi-omics data integration
 - Reproducibility in computational research
 
+## Professional Certifications
+
+- **Elastic Certified Engineer** — Elastic
+  (July 2024 – July 2026; expired)
+
 ## Professional Interests
 
 I am interested in contributing to scientific software peer
