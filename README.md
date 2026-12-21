@@ -3,7 +3,7 @@
 ### Bioinformatics Scientist | Scientific Software | Pharmaceutical R&D
 
 I am a Bioinformatics Scientist at AbbVie with a Master's
-degree in Biology specializing in Bioinformatics and five years
+degree in Biology specializing in Bioinformatics and six years
 of experience in bioinformatics data engineering.
 
 My work bridges biology, software engineering, and data science
