@@ -1,6 +1,6 @@
 # Hi, I'm Pranav Sahasrabudhe
 
-### Bioinformatics Engineer | Scientific Software | Pharmaceutical R&D
+### Bioinformatics Scientist | Scientific Software | Pharmaceutical R&D
 
 I am a Bioinformatics Engineer at AbbVie with a Master's
 degree in Biology specializing in Bioinformatics and five years
