@@ -4,7 +4,7 @@
 
 I am a Bioinformatics Engineer at AbbVie with a Master's
 degree in Biology specializing in Bioinformatics and five years
-of experience in pharmaceutical data engineering.
+of experience in bioinformatics data engineering.
 
 My work bridges biology, software engineering, and data science
 to develop scalable data infrastructure, computational workflows,
