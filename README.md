@@ -103,3 +103,10 @@ critical manuscript review, and feedback.
 I am interested in contributing to scientific software peer
 review, open-source bioinformatics projects, and collaborative
 research at the intersection of biology and data engineering.
+
+
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=cppdh6MAAAAJ) |
+[ORCID](https://orcid.org/0009-0003-5540-7369) |
+[Web of Science](https://www.webofscience.com/wos/author/record/RVB-9582-2026) |
+[LinkedIn](https://www.linkedin.com/in/pranavs22/)
+
